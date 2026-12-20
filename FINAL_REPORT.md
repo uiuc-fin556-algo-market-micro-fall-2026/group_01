@@ -8,6 +8,19 @@ University of Illinois Urbana-Champaign, December 2026
 
 ---
 
+## The team
+
+Four students at the University of Illinois Urbana-Champaign.
+
+| Name | About | Contact |
+|---|---|---|
+| **Devminda Abeynayake** | Devminda Abeynayake is pursuing a Master of Science in Financial Engineering at the University of Illinois Urbana-Champaign. With a bachelor's degree in Industrial Statistics, Devminda has spent over four years as a quantitative developer and data engineer. Research interests: machine learning, econometrics and policy evaluation. | [LinkedIn](https://www.linkedin.com/in/devminda-abeynayake/)<br>+1 (217) 721-6463 |
+| **Mustafa Waqar** | Mustafa Waqar is pursuing a Master of Science in Financial Engineering at the University of Illinois Urbana-Champaign, holds a bachelor's degree in Economics from LUMS, and has passed all three levels of the CFA program. Before UIUC, Mustafa spent three years as an FX sales dealer at Bank Alfalah (Abu Dhabi Group), managing risk on a USD 1B+ corporate FX book. Research interests: monetary policy and the Treasury curve, credit, and regime-aware hedging. | [LinkedIn](https://www.linkedin.com/in/mustafawaqar/)<br>+1 (217) 402-3215 |
+| **Parker Boyce** | [Bio to be added from Parker's LinkedIn.] | [LinkedIn](https://www.linkedin.com/in/parker-boyce-125005251/)<br>+1 (330) 421-7354 |
+| **Lanting Li** | Lanting Li is pursuing a Master of Science in Finance at the University of Illinois Urbana-Champaign. With a bachelor's degree in Finance, she has experience in asset allocation research, financial modeling, and financial data analysis. | [LinkedIn](https://www.linkedin.com/in/lanting-li-126551380/) |
+
+---
+
 ## Abstract
 
 Can the flow of orders into a stock's order book tell us where its price is going in the next few milliseconds, and can that knowledge be turned into money? We rebuilt NVIDIA's full Nasdaq order book from 671 million exchange messages over 61 trading days in early 2025, and asked the question twice: first as forecasters, then as traders.
@@ -33,8 +46,7 @@ Along the way we built two reusable tools: **pcapmbo**, an open-source library t
 7. [What it means](#7-what-it-means)
 8. [What we built along the way](#8-what-we-built-along-the-way)
 9. [Conclusion](#9-conclusion)
-10. [The team](#the-team)
-11. [Appendix: methods, reproducibility, tools and AI assistance](#appendix)
+10. [Appendix: methods, reproducibility, tools and AI assistance](#appendix)
 
 ---
 
@@ -325,19 +337,6 @@ Asked to review someone's backtest, the assistant works through every item, reru
 ## 9. Conclusion
 
 Order flow does predict the next price move in NVIDIA, Apple and Tesla: modestly, consistently and with trustworthy probabilities, mostly through the imbalance of the best queues. But the predictions are worth a fraction of a cent, trading costs cents, and the most reliable signals describe moves that are over before a realistic trader can act. Crossing the spread on them loses money at any horizon. Posting quotes loses to better-informed traders, and loses more the wider the spread. The forecast barely changes either result, while speed changes it a great deal. The question that matters for trading on order flow is not "can we predict the next tick?" but "can we act on it before everyone else?"
-
----
-
-## The team
-
-Four students at the University of Illinois Urbana-Champaign.
-
-| Name | About | Contact |
-|---|---|---|
-| **Devminda Abeynayake** | Devminda Abeynayake is pursuing a Master of Science in Financial Engineering at the University of Illinois Urbana-Champaign. With a bachelor's degree in Industrial Statistics, Devminda has spent over four years as a quantitative developer and data engineer. Research interests: machine learning, econometrics and policy evaluation. | [LinkedIn](https://www.linkedin.com/in/devminda-abeynayake/)<br>+1 (217) 721-6463 |
-| **Mustafa Waqar** | Mustafa Waqar is pursuing a Master of Science in Financial Engineering at the University of Illinois Urbana-Champaign, holds a bachelor's degree in Economics from LUMS, and has passed all three levels of the CFA program. Before UIUC, Mustafa spent three years as an FX sales dealer at Bank Alfalah (Abu Dhabi Group), managing risk on a USD 1B+ corporate FX book. Research interests: monetary policy and the Treasury curve, credit, and regime-aware hedging. | [LinkedIn](https://www.linkedin.com/in/mustafawaqar/)<br>+1 (217) 402-3215 |
-| **Parker Boyce** | [Bio to be added from Parker's LinkedIn.] | [LinkedIn](https://www.linkedin.com/in/parker-boyce-125005251/)<br>+1 (330) 421-7354 |
-| **Lanting Li** | Lanting Li is pursuing a Master of Science in Finance at the University of Illinois Urbana-Champaign. With a bachelor's degree in Finance, she has experience in asset allocation research, financial modeling, and financial data analysis. | [LinkedIn](https://www.linkedin.com/in/lanting-li-126551380/) |
 
 ---
 
