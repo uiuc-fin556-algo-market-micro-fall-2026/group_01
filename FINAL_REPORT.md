@@ -6,9 +6,6 @@
 Devminda Abeynayake, Mustafa Waqar, Parker Boyce and Lanting Li
 University of Illinois Urbana-Champaign, December 2026
 
-<img src="report/figures/qr/report.png" width="110" alt="QR code to this report"><br>
-*Scan for this report online. Each teammate's bio and contact details are in [The team](#the-team).*
-
 ---
 
 ## Abstract
@@ -333,14 +330,14 @@ Order flow does predict the next price move in NVIDIA, Apple and Tesla: modestly
 
 ## The team
 
-Four students at the University of Illinois Urbana-Champaign. Scan a code to open that person's LinkedIn.
+Four students at the University of Illinois Urbana-Champaign.
 
-| | Who | Contact |
-|:---:|---|---|
-| <img src="report/figures/qr/devminda.png" width="110" alt="QR code: Devminda's LinkedIn"> | **Devminda Abeynayake**<br>Led the project. Built the tools that turn raw exchange data into a clean order book, the forecasting models, the trading simulator and backtests, the pipeline that reruns the study for any stock, and the Claude skill. Wrote the final report. | [LinkedIn](https://www.linkedin.com/in/devminda-abeynayake/)<br>+1 (217) 721-6463 |
-| <img src="report/figures/qr/mustafa.png" width="110" alt="QR code: Mustafa's LinkedIn"> | **Mustafa Waqar**<br>Wrote the programs that read Nasdaq's raw data feed, in Python and in C++ (16 times faster). Built the first forecasting model and the tools to score it, ran the direction-of-next-move experiment, and made the interactive demo and presentation pages. | [LinkedIn](https://www.linkedin.com/in/mustafawaqar/)<br>+1 (217) 402-3215 |
-| <img src="report/figures/qr/parker.png" width="110" alt="QR code: Parker's LinkedIn"> | **Parker Boyce**<br>Ran the whole study again on Tesla, our second stock, and wrote up how its results compare with NVIDIA's. | [LinkedIn](https://www.linkedin.com/in/parker-boyce-125005251/)<br>+1 (330) 421-7354 |
-| <img src="report/figures/qr/lanting.png" width="110" alt="QR code: Lanting's LinkedIn"> | **Lanting Li**<br>Wrote the project overview and research approach, and built the simulated order book data we used to test our tools before the real data was ready. | [LinkedIn](https://www.linkedin.com/in/lanting-li-126551380/) |
+| Name | About | Contact |
+|---|---|---|
+| **Devminda Abeynayake** | Devminda Abeynayake is pursuing a Master of Science in Financial Engineering at the University of Illinois Urbana-Champaign. With a bachelor's degree in Industrial Statistics, Devminda has spent over four years as a quantitative developer and data engineer. Research interests: machine learning, econometrics and policy evaluation. | [LinkedIn](https://www.linkedin.com/in/devminda-abeynayake/)<br>+1 (217) 721-6463 |
+| **Mustafa Waqar** | Mustafa Waqar is pursuing a Master of Science in Financial Engineering at the University of Illinois Urbana-Champaign, holds a bachelor's degree in Economics from LUMS, and has passed all three levels of the CFA program. Before UIUC, Mustafa spent three years as an FX sales dealer at Bank Alfalah (Abu Dhabi Group), managing risk on a USD 1B+ corporate FX book. Research interests: monetary policy and the Treasury curve, credit, and regime-aware hedging. | [LinkedIn](https://www.linkedin.com/in/mustafawaqar/)<br>+1 (217) 402-3215 |
+| **Parker Boyce** | [Bio to be added from Parker's LinkedIn.] | [LinkedIn](https://www.linkedin.com/in/parker-boyce-125005251/)<br>+1 (330) 421-7354 |
+| **Lanting Li** | Lanting Li is pursuing a Master of Science in Finance at the University of Illinois Urbana-Champaign. With a bachelor's degree in Finance, she has experience in asset allocation research, financial modeling, and financial data analysis. | [LinkedIn](https://www.linkedin.com/in/lanting-li-126551380/) |
 
 ---
 
