@@ -8,8 +8,6 @@
 2. Overleaf: **New Project → Upload Project**, choose the zip.
 3. Compiler: pdfLaTeX (the default). Bibliography: BibTeX (the default).
 
-Placeholder to fill in: the "Tools and AI assistance" appendix.
-
 ## Build locally
 
 ```bash
