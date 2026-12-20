@@ -380,4 +380,4 @@ All code, tests and documentation are in this repository. Every experiment has a
 
 ### C. Tools and AI assistance
 
-*[Team to complete: describe how AI coding assistants were used, as required by the course.]*
+Most of the code in this project was written with the help of Claude, Anthropic's AI assistant, used through Claude Code. Our research, including the methods, the results and the claims in this report, was double-checked with Claude.
