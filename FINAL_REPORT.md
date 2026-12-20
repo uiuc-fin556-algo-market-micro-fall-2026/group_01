@@ -6,6 +6,9 @@
 Devminda Abeynayake, Mustafa Waqar, Parker Boyce and Lanting Li
 University of Illinois Urbana-Champaign, December 2026
 
+<img src="report/figures/qr/report.png" width="110" alt="QR code to this report"><br>
+*Scan for this report online. Each teammate's bio and contact details are in [The team](#the-team).*
+
 ---
 
 ## Abstract
@@ -33,7 +36,8 @@ Along the way we built two reusable tools: **pcapmbo**, an open-source library t
 7. [What it means](#7-what-it-means)
 8. [What we built along the way](#8-what-we-built-along-the-way)
 9. [Conclusion](#9-conclusion)
-10. [Appendix: methods, reproducibility, tools and AI assistance](#appendix)
+10. [The team](#the-team)
+11. [Appendix: methods, reproducibility, tools and AI assistance](#appendix)
 
 ---
 
@@ -324,6 +328,19 @@ Asked to review someone's backtest, the assistant works through every item, reru
 ## 9. Conclusion
 
 Order flow does predict the next price move in NVIDIA, Apple and Tesla: modestly, consistently and with trustworthy probabilities, mostly through the imbalance of the best queues. But the predictions are worth a fraction of a cent, trading costs cents, and the most reliable signals describe moves that are over before a realistic trader can act. Crossing the spread on them loses money at any horizon. Posting quotes loses to better-informed traders, and loses more the wider the spread. The forecast barely changes either result, while speed changes it a great deal. The question that matters for trading on order flow is not "can we predict the next tick?" but "can we act on it before everyone else?"
+
+---
+
+## The team
+
+Four students at the University of Illinois Urbana-Champaign. Scan a code to open that person's LinkedIn.
+
+| | Who | Contact |
+|:---:|---|---|
+| <img src="report/figures/qr/devminda.png" width="110" alt="QR code: Devminda's LinkedIn"> | **Devminda Abeynayake**<br>Led the project. Built the tools that turn raw exchange data into a clean order book, the forecasting models, the trading simulator and backtests, the pipeline that reruns the study for any stock, and the Claude skill. Wrote the final report. | [LinkedIn](https://www.linkedin.com/in/devminda-abeynayake/)<br>+1 (217) 721-6463 |
+| <img src="report/figures/qr/mustafa.png" width="110" alt="QR code: Mustafa's LinkedIn"> | **Mustafa Waqar**<br>Wrote the programs that read Nasdaq's raw data feed, in Python and in C++ (16 times faster). Built the first forecasting model and the tools to score it, ran the direction-of-next-move experiment, and made the interactive demo and presentation pages. | [LinkedIn](https://www.linkedin.com/in/mustafawaqar/)<br>+1 (217) 402-3215 |
+| <img src="report/figures/qr/parker.png" width="110" alt="QR code: Parker's LinkedIn"> | **Parker Boyce**<br>Ran the whole study again on Tesla, our second stock, and wrote up how its results compare with NVIDIA's. | [LinkedIn](https://www.linkedin.com/in/parker-boyce-125005251/)<br>+1 (330) 421-7354 |
+| <img src="report/figures/qr/lanting.png" width="110" alt="QR code: Lanting's LinkedIn"> | **Lanting Li**<br>Wrote the project overview and research approach, and built the simulated order book data we used to test our tools before the real data was ready. | [LinkedIn](https://www.linkedin.com/in/lanting-li-126551380/) |
 
 ---
 

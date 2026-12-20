@@ -46,6 +46,12 @@
 
 \begin{document}
 \maketitle
+\vspace{-1.2em}
+\begin{center}
+\includegraphics[width=20mm]{figures/qr/report.png}\\[1pt]
+{\footnotesize Scan for this report online. Each teammate's bio and contact details are in
+Section~\ref{sec:team}.}
+\end{center}
 
 \begin{abstract}
 \noindent
@@ -701,6 +707,22 @@ of a cent, trading costs cents, and the most reliable signals describe moves tha
 realistic trader can act. Crossing the spread on them loses money at any horizon. Posting quotes loses to better-informed traders, and loses more the wider the spread. The forecast barely changes either result, while speed changes it a great
 deal. The question that matters for trading on order flow is not ``can we predict the next tick?''
 but ``can we act on it before everyone else?''
+
+% =================================================================
+\clearpage
+\section{The team}
+\label{sec:team}
+
+Four students at the University of Illinois Urbana-Champaign. Scan a code to open that person's LinkedIn.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}m{24mm}X@{}}
+\includegraphics[width=22mm]{figures/qr/devminda.png} & \textbf{Devminda Abeynayake}\newline Led the project. Built the tools that turn raw exchange data into a clean order book, the forecasting models, the trading simulator and backtests, the pipeline that reruns the study for any stock, and the Claude skill. Wrote the final report.\newline{\small \href{https://www.linkedin.com/in/devminda-abeynayake/}{LinkedIn} \,$\cdot$\, +1 (217) 721-6463} \\[6pt]
+\includegraphics[width=22mm]{figures/qr/mustafa.png} & \textbf{Mustafa Waqar}\newline Wrote the programs that read Nasdaq's raw data feed, in Python and in C++ (16 times faster). Built the first forecasting model and the tools to score it, ran the direction-of-next-move experiment, and made the interactive demo and presentation pages.\newline{\small \href{https://www.linkedin.com/in/mustafawaqar/}{LinkedIn} \,$\cdot$\, +1 (217) 402-3215} \\[6pt]
+\includegraphics[width=22mm]{figures/qr/parker.png} & \textbf{Parker Boyce}\newline Ran the whole study again on Tesla, our second stock, and wrote up how its results compare with NVIDIA's.\newline{\small \href{https://www.linkedin.com/in/parker-boyce-125005251/}{LinkedIn} \,$\cdot$\, +1 (330) 421-7354} \\[6pt]
+\includegraphics[width=22mm]{figures/qr/lanting.png} & \textbf{Lanting Li}\newline Wrote the project overview and research approach, and built the simulated order book data we used to test our tools before the real data was ready.\newline{\small \href{https://www.linkedin.com/in/lanting-li-126551380/}{LinkedIn}} \\[6pt]
+\end{tabularx}
+\end{center}
 
 \bibliographystyle{plainnat}
 \bibliography{refs}
