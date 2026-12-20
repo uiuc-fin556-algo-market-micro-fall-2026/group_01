@@ -19,7 +19,7 @@ model experiments (E4–E6) follow the same pattern; their commands are on the
 
 | What | Details |
 |---|---|
-| GitHub | access to `FIN-556-Market-Microstructures/project_repo` |
+| GitHub | access to `uiuc-fin556-algo-market-micro-fall-2026/group_01` |
 | Box | an invitation to the team's `fin556` folder, from its owner. Accept it in Box before you start |
 | Machine | Linux (or macOS), Python 3.9+, `git`, `tmux`, internet access |
 | Memory | 32 GB RAM minimum, 64 GB or more comfortable |
@@ -37,8 +37,8 @@ The Box folder holds:
 ## 1. Get the code
 
 ```bash
-git clone https://github.com/FIN-556-Market-Microstructures/project_repo.git
-cd project_repo
+git clone https://github.com/uiuc-fin556-algo-market-micro-fall-2026/group_01.git
+cd group_01
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -57,7 +57,7 @@ mkdir -p ~/bin && cd /tmp
 curl -LO https://downloads.rclone.org/rclone-current-linux-amd64.zip
 unzip -o rclone-current-linux-amd64.zip && cp rclone-*-linux-amd64/rclone ~/bin/
 export PATH="$HOME/bin:$PATH"          # add this line to ~/.bashrc too
-cd ~/project_repo && rclone version
+cd ~/group_01 && rclone version
 ```
 
 **Create the remote**, named `box` (the scripts assume that name):

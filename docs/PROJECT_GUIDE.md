@@ -3,7 +3,7 @@
 This guide is for team members who want to start contributing. It covers how
 the repository is laid out, how data moves through the pipeline, what each
 stage expects as input and output, and what is still to be built. The
-[README](https://github.com/FIN-556-Market-Microstructures/project_repo/blob/main/README.md) explains *what* we study and why. This file explains
+[README](https://github.com/uiuc-fin556-algo-market-micro-fall-2026/group_01/blob/main/README.md) explains *what* we study and why. This file explains
 *how* the code does it.
 
 Keep this file up to date when you add a stage or change a column name.
@@ -232,7 +232,7 @@ can be checked against the synthetic one.
 
 Built by `src/ofi/features.py` from one day's `book` + `trades`; the column
 list is `FEATURE_COLS` in
-[`src/ofi/schema.py`](https://github.com/FIN-556-Market-Microstructures/project_repo/blob/main/src/ofi/schema.py).
+[`src/ofi/schema.py`](https://github.com/uiuc-fin556-algo-market-micro-fall-2026/group_01/blob/main/src/ofi/schema.py).
 One row per observation; every predictor uses only data at or before t (a
 test cuts off the future and checks nothing changes).
 
