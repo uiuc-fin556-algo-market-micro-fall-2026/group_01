@@ -38,6 +38,7 @@ Our price measure is the mid-price: the average of the best available buy price 
 | Setting up a new machine (Python, Box via rclone) | [Run on a new machine](docs/new-machine.md) |
 | Interactive demo of the fill simulator | [Fill simulator demo](docs/fill-demo.md) |
 | The tools as a Claude skill | [Claude skill](docs/skill.md), `skills/microstructure-lab/` |
+| pcapmbo: raw Nasdaq captures to order-book events (Rust + Python) | [`pcapmbo/`](pcapmbo/README.md), a copy of [its own repo](https://github.com/FIN-556-Market-Microstructures/pcapmbo) with its history |
 | How the work was split into tasks | `tickets/` (one file per task, T0–T11) |
 | Code | `parser/` ITCH parser (C++ and Python), `src/streamer` data reader, `src/ofi` book, features, models, statistics, `src/backtest` taker, queue simulator, quoting; `scripts/` one script per experiment |
 

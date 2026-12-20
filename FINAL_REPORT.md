@@ -375,7 +375,7 @@ Order flow does predict the next price move in NVIDIA, Apple and Tesla: modestly
 All code, tests and documentation are in this repository. Every experiment has a single script and a documented command ([docs/experiments.md](docs/experiments.md)); full results tables are in [docs/results.md](docs/results.md). `scripts/run_stock.py` reruns the whole study for any Nasdaq ticker, and `scripts/compare_stocks.py` builds the cross-stock table (runbook: [tickets/T11-second-stock.md](tickets/T11-second-stock.md)). The market data is licensed for the course and is not included; only aggregate results are published. The figures are generated from the results tables by `scripts/make_report_figures.py`. A typeset PDF version of this report is in [report/main.pdf](report/main.pdf).
 
 - **Project repository and website:** https://github.com/uiuc-fin556-algo-market-micro-fall-2026/group_01, https://uiuc-fin556-algo-market-micro-fall-2026.github.io/group_01/
-- **pcapmbo:** https://github.com/FIN-556-Market-Microstructures/pcapmbo
+- **pcapmbo:** [`pcapmbo/`](pcapmbo/README.md) in this repository, copied from https://github.com/FIN-556-Market-Microstructures/pcapmbo
 - **Claude skill:** `skills/microstructure-lab/` in this repository; packaged with `python scripts/package_skill.py`.
 
 ### C. Tools and AI assistance
