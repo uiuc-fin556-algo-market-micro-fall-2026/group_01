@@ -206,5 +206,5 @@ python -m streamer.convert /tmp/gen/nvda_lob_1ms.csv  --outdir data/synthetic --
 ```
 
 The code definition lives in
-[`src/streamer/schema.py`](https://github.com/FIN-556-Market-Microstructures/project_repo/blob/main/src/streamer/schema.py).
+[`src/streamer/schema.py`](https://github.com/uiuc-fin556-algo-market-micro-fall-2026/group_01/blob/main/src/streamer/schema.py).
 If you change this page, change that file in the same pull request.

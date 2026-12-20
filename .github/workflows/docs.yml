@@ -1,5 +1,5 @@
 # Builds the MkDocs site and publishes it to GitHub Pages:
-#   https://fin-556-market-microstructures.github.io/group_1/
+#   https://uiuc-fin556-algo-market-micro-fall-2026.github.io/group_01/
 #
 # - Push to main (docs changed): build, then deploy.
 # - Pull request (docs changed): build only, so broken links fail the PR check.
@@ -43,9 +43,7 @@ jobs:
           path: site
 
   deploy:
-    # publish only from the team's own repos (project_repo, group_1); in copies such as the
-    # course submission repo, where Pages is off, the site is still built as a check
-    if: github.event_name != 'pull_request' && github.repository_owner == 'FIN-556-Market-Microstructures'
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:
